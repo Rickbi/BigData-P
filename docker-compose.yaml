@@ -37,6 +37,7 @@ services:
       - ./notebooks:/src/notebooks
       - ./data:/src/data
       - ./output:/src/output
+      - ./test:/scr/test
     working_dir: /src
     command: >
       jupyter notebook
